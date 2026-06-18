@@ -1,0 +1,131 @@
+{
+    "handle": "strangerr01",
+    "problems": {
+        "1354C1": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1883D": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1873G": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1703G": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1619D": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1555C": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1475C": {
+            "status": "First-Go Success",
+            "attempts": 1,
+            "date": "2026-05-10 18:47"
+        },
+        "1360E": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1624D": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1490E": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1538C": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1335D": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1676G": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1722D": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1692G": {
+            "status": "First-Go Success",
+            "attempts": 1,
+            "date": "2026-05-06 18:28"
+        },
+        "1850F": {
+            "status": "Multi-Try AC",
+            "attempts": 2,
+            "date": "2026-05-06 21:04"
+        },
+        "1520E": {
+            "status": "First-Go Success",
+            "attempts": 1,
+            "date": "2026-05-08 09:32"
+        },
+        "1360D": {
+            "status": "Multi-Try AC",
+            "attempts": 2,
+            "date": "2025-07-11 20:56"
+        },
+        "1843D": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1742E": {
+            "status": "Multi-Try AC",
+            "attempts": 3,
+            "date": "2025-08-23 23:42"
+        },
+        "1676H2": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1551B2": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1352E": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1324D": {
+            "status": "Unsolved",
+            "attempts": 0,
+            "date": ""
+        },
+        "1475D": {
+            "status": "Unsolved",
+            "attempts": 1,
+            "date": ""
+        }
+    },
+    "last_sync": "2026-06-18 10:24:18"
+}

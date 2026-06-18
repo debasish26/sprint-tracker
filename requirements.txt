@@ -1,0 +1,1 @@
+# No external dependencies required. This project runs on Python's built-in standard library.
